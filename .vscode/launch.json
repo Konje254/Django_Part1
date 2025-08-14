@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "type": "pwa-msedge",
+            "request": "launch",
+            "name": "Open hello.html",
+            "file": "c:\\Users\\Konje\\Desktop\\1-LEARNING_FOLDER\\BACKEND_DEVELOPMENT\\PYTHON_TRACK\\4-DJANGO\\Django-Learning\\storefront\\playground\\templates\\hello.html"
+        },
+        {
+            "name": "Python: Django",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}\\manage.py",
+            "args": [
+                "runserver",
+                "9000"
+            ],
+            "django": true,
+            "justMyCode": true
+        }
+    ]
+}
